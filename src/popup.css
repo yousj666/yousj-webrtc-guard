@@ -1,0 +1,25 @@
+*{box-sizing:border-box;margin:0}
+body{width:330px;font-family:Manrope,system-ui,"PingFang SC","Microsoft YaHei",sans-serif;background:#131209;color:#f5efe0;padding:18px}
+.brand{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:2px;color:rgba(245,239,224,.6);font-weight:700}
+.logo{width:24px;height:24px;border-radius:50%;background:#f0b429;color:#131209;display:grid;place-items:center;font-size:13px;letter-spacing:0}
+h1{font-size:25px;margin:14px 0 6px;letter-spacing:.2px}
+h1 em{font-style:normal;color:#f0b429}
+.sub{color:rgba(245,239,224,.66);font-size:13px;line-height:1.6;margin-bottom:14px}
+.status{padding:12px;border-radius:14px;background:#1c1a12;border:1px solid #332e1d;font-size:13.5px;text-align:center;margin-bottom:12px}
+.status.guard,.status.same{color:#f0b429;border-color:rgba(240,180,41,.45)}
+.status.off{color:#ffb3a7}
+.modes{display:flex;background:#1c1a12;border:1px solid #332e1d;border-radius:99px;padding:3px;gap:3px}
+.modes button{flex:1;border:0;background:transparent;color:rgba(245,239,224,.66);padding:9px 0;border-radius:99px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit;transition:all .15s}
+.modes button.active{background:#f0b429;color:#131209;font-weight:800}
+.desc{font-size:12.5px;color:rgba(245,239,224,.66);line-height:1.6;margin:10px 2px 0;min-height:40px}
+.exit{display:flex;align-items:center;gap:8px;background:#1c1a12;border:1px solid #332e1d;border-radius:14px;padding:11px 12px;margin-top:6px;font-size:12.5px;color:rgba(245,239,224,.66)}
+.exit b{flex:1;color:#f5efe0;font-family:"JetBrains Mono",Consolas,monospace;font-size:13px;word-break:break-all}
+.exit button{border:1px solid #332e1d;background:transparent;color:#f0b429;border-radius:99px;padding:5px 12px;cursor:pointer;font-family:inherit;font-size:12px}
+.row{display:flex;justify-content:space-between;align-items:center;margin:16px 2px;font-size:13.5px;cursor:pointer}
+.row input{display:none}
+.row i{width:48px;height:28px;border-radius:99px;background:#1c1a12;position:relative;transition:.2s;border:1px solid #332e1d;flex-shrink:0}
+.row i:after{content:"";position:absolute;width:22px;height:22px;border-radius:50%;background:#f5efe0;top:2px;left:2px;transition:.2s}
+.row input:checked+i{background:#f0b429}
+.row input:checked+i:after{left:22px;background:#131209}
+.tip{font-size:12px;color:rgba(245,239,224,.5);line-height:1.6}
+.foot{text-align:center;margin-top:14px;font-size:11px;letter-spacing:2px;color:rgba(245,239,224,.4)}

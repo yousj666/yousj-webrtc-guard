@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>Yousj WebRTC Guard</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<main>
+  <div class="brand"><span class="logo">Y</span><span>YOUSJ TOOLS</span></div>
+  <h1>WebRTC <em>Guard</em></h1>
+  <p class="sub">防止 WebRTC 泄露真实 IP，对所有网站生效</p>
+  <div class="status" id="status">检测中…</div>
+  <div class="modes" role="tablist">
+    <button data-mode="off">不防护</button>
+    <button data-mode="guard">防护</button>
+    <button data-mode="same">同节点 IP</button>
+  </div>
+  <p class="desc" id="desc"></p>
+  <div class="exit" id="exitRow">
+    <span>当前出口 IP</span><b id="exitIp">—</b>
+    <button id="refresh">刷新</button>
+  </div>
+  <label class="row"><span>拦截 IP 候选</span><input type="checkbox" id="block" checked><i></i></label>
+  <p class="tip">切换模式后刷新页面生效。同节点 IP：WebRTC 只暴露与当前代理出口相同的 IP，其余候选全部过滤。</p>
+  <p class="foot">YOUSJ · ipcheck.yousj.cc</p>
+</main>
+<script src="popup.js"></script>
+</body></html>
